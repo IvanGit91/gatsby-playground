@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "public": true,
+  "alias": "gatsby-playground",
+  "regions": ["bru"],
+  "builds": [
+    {
+      "src": "public/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [{ "src": "/(.*)", "dest": "public/$1" }]
+}
